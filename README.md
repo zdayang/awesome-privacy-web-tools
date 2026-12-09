@@ -22,6 +22,7 @@ Traditional web tools often process your sensitive data (JSON configs, API keys,
 - [ToolArks Image Compressor](https://toolarks.com/en/image-compressor) - High-performance WASM-based compression.
 - [Excalidraw](https://excalidraw.com/) - Virtual whiteboard for sketching hand-drawn like diagrams with end-to-end encryption.
 - [Squoosh](https://squoosh.app/) - Google Chrome Labs' image optimizer that runs locally.
+- [Photo Tool Shed](https://phototoolshed.com/) - Free local photo tools for cropping, resizing, compression and format conversion.
 
 ## 🔐 Security & Privacy
 
