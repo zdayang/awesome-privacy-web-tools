@@ -27,6 +27,7 @@ Traditional web tools often process your sensitive data (JSON configs, API keys,
 
 - [Bitwarden Password Generator](https://bitwarden.com/password-generator/) - Locally generated secure passwords.
 - [ToolArks QR Generator](https://toolarks.com/en/qr-generator) - Create QR codes without leaking the content to a third-party generator API.
+- [QR Code Shed](https://qrcodeshed.com/qr-code-scanner/) - Decode a QR code from a local image and inspect its contents in the browser.
 
 ## 📄 Text & Content
 
